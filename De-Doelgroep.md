@@ -6,26 +6,13 @@ Maar uit onderzoek van FH Westküste University of Applied Sciences in 2021 is h
 *https://dmexco.com/stories/the-gamer-fascination-what-makes-this-target-audience-so-interesting/*
 
 Ook heb ik gekeken naar mijn eigen omgeving. Vrijwel iedereen die ik spreek speelt wel eens games. De ene dagelijks de ander wat minder. Zij verschillen van gender, leeftijd, interesses en nog veel meer. Hieruit blijkt dat gamers een hele diverse doelgroep zijn.
-Bron: https://dmexco.com/stories/the-gamer-fascination-what-makes-this-target-audience-so-interesting/
 
 
 # Job Stories
-De jobstorsies zijn gespecificeerd op het aanmaken van een account.
+De jobstorsies zijn gespecificeerd op het kiezen en opslaan van behoeften.
 
-- Als ik een account aanmaak wil ik een unieke gebruikersnaam zodat ik makkelijk t herkennen ben
-- Als ik een account aanmaak wil ik een sterk wachtwoord zodat ik niet gehackt kan worden
-- Als ik een account aanmaak wil ik mijn wachtwoord kunnen opslaan zodat ik deze niet kwijt kan raken
-- Als ik een account aanmaak wil ik een avatar kunnen kiezen of uploaden zodat mensen mij makkelijk kunnen herkennen
-- Als ik een account aanmaak wil ik mijn gebruikersnaam kunnen opvragen zodat ik deze niet kan vergeten 
-
-## Requirements voor een unieke gebruikersnaam
-- Suggesties voor gebruikersnaam
-- Maximaal 10 karakters 
-- Mag maar een keer in de database voorkomen
-- Speciale tekens, cijfers en hoofdletters toestaan
-
-# Concept Onderzoek
-Om het beste uit mijn eigen concept te halen 
+- Wanneer ik bepaalde behoeften gekozen heb wil ik deze kunnen opslaan zodat ik deze altijd terug kan vinden 
+- Wanneer ik bepaalde behoeften gekozen heb wil ik 
 
 
 
