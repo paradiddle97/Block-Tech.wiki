@@ -1,1 +1,1 @@
-Wiki for Blok Tech | YOUR_NAME | YOUR_CLASS |
+Wiki for Blok Tech | Niels Aling | TECH 2 |
