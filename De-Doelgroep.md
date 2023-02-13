@@ -1,11 +1,12 @@
 # Job Stories
-De jobstorsies zijn gespecificeerd op het kiezen en opslaan van behoeften.
 
-- Wanneer ik bepaalde behoeften gekozen heb wil ik deze kunnen opslaan zodat ik deze altijd terug kan vinden 
-- Wanneer ik bepaalde behoeften gekozen heb wil ik deze nog kunnen veranderen zodat ik van gedachten kan veranderen 
-- Wanneer ik ...?
+- Als gamer wil ik zelf een wereld samen kunnen stellen om een meer persoonlijke ervaring te krijgen.
+- Als gamer wil ik een account kunnen maken om mijn werelden op te slaan.
+- Als gamer wil ik mijn werelden kunnen delen met mijn vrienden zodat zij mijn persoonlijke wereld kunnen zien
+- Als gamer wil ik kunnen kiezen uit meerdere werelden die passen bij mijn behoeften.
+- Als gamer wil ik snel terug kunnen gaan naar mijn laatst bezochte wereld.
 
-## Requirements 
+## Requirements (opslaan van behoeften)
 - 
 
 
