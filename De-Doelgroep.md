@@ -7,7 +7,9 @@
 - Als gamer wil ik snel terug kunnen gaan naar mijn laatst bezochte wereld.
 
 ## Requirements (opslaan van behoeften)
-- 
+- De gebruiker moet meerdere werelden kunnen opslaan
+- Veranderingen moeten worden opgeslagen (ook wanneer er van pagina gewisseld wordt
+-  
 
 
 
