@@ -1,4 +1,8 @@
 # Requirements List
+- De gebruiker moet meerdere werelden kunnen opslaan
+- Veranderingen moeten worden opgeslagen (ook wanneer er van pagina gewisseld wordt
+
+
 
 Split up your Job Stories in clear technical requirements and create a full requirement list. Try to think mostly in technical requirements. It might be a good idea to 'split' up your requirements list and categorize your requirements based on the MoSCow method.
 

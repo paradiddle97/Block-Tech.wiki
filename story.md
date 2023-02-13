@@ -1,6 +1,6 @@
 # Job Story
-
-Write ~5 (or more) Job Stories (to generate ideas) and pick one to continue working on. Also explain what features you looked at from other matching applications. Clearly explain why you decided to pick one Job Story to continue working on as a feature.
-
-Methods that can be used for research:
-* https://jtbd.info/replacing-the-user-story-with-the-job-story-af7cdee10c27
+- Als gamer wil ik zelf een wereld samen kunnen stellen om een meer persoonlijke ervaring te krijgen.
+- Als gamer wil ik een account kunnen maken om mijn werelden op te slaan.
+- Als gamer wil ik mijn werelden kunnen delen met mijn vrienden zodat zij mijn persoonlijke wereld kunnen zien
+- Als gamer wil ik kunnen kiezen uit meerdere werelden die passen bij mijn behoeften.
+- Als gamer wil ik snel terug kunnen gaan naar mijn laatst bezochte wereld.
