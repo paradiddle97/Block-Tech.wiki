@@ -15,12 +15,9 @@ For most of the time I will use the command line and work locally and will proba
 - git push
 - git pull 
 - code 
-- 
 
+I use both the GUI and the version control build in my editor. 
 
-* Do you use a GUI or the version control build into your code editor?
-
+## Problems 
 Did you encouter any problems while setting up GitHub?
-
-* Are you using SSH or personal access token?
-* Did you have any merge conflicts or problems when merging?
+At the beginning I had a couple problems with setting up Github. But it was mostly lack of understanding. I had problems with logging into my account using the terminal but found the solution pretty quick; a personal access token. 
