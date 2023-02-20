@@ -1,14 +1,23 @@
 # Version Control
+For all different features there will be a new branch. So all the commits are structured and you can easily find and undo your changes. 
 
-Write about how you version control your application.
+All commits will be no longer than 50 characters and should always be able to complete the sentence: "If applied, this commit will".
 
-* Do you use different branches for different features?
-* How do you write your commit messages?
-* When do you commit? 
+Commit often, with every change and if the commit message becomes to long you waited to long to commit.
 
-Additionally you can explain how you use GitHub.
 
-* Do you use the commandline and what commands do you typically use?
+## How do I use Github?
+For most of the time I will use the command line and work locally and will probably only use Github to check pull requests and merge branches. I mostly use the following commands:
+- cd
+- touch 
+- git add .
+- git commit -m
+- git push
+- git pull 
+- code 
+- 
+
+
 * Do you use a GUI or the version control build into your code editor?
 
 Did you encouter any problems while setting up GitHub?
