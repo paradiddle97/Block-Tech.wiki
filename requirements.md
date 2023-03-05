@@ -1,11 +1,20 @@
 # Requirements List
-- De gebruiker moet meerdere werelden kunnen opslaan
-- Veranderingen moeten worden opgeslagen (ook wanneer er van pagina gewisseld wordt
+De requirements die bij de jobstory (een wereld samen stellen) zouden kunnen horen zijn:
 
+## Must have
+- De app moet laten zien wat voor opties er allemaal zijn om een wereld mee te kunnen creëren
+- De gebruiker moet meerdere opties aan kunnen klikken per onderwerp 
+- De gebruiker moet na het selecteren van de opties een wereld te zien krijgen die matcht bij diens behoeften
+- 
 
+## Should have
+- De gebruiker moet later uit meerdere werelden kunnen kiezen
+- Veranderingen van de gebruiker moeten worden opgeslagen (ook wanneer er van pagina gewisseld wordt
 
-Split up your Job Stories in clear technical requirements and create a full requirement list. Try to think mostly in technical requirements. It might be a good idea to 'split' up your requirements list and categorize your requirements based on the MoSCow method.
+## Could have 
+- De gebruiker kan werelden na gebruik opslaan en herbezoeken 
+- de gebruiker kan random opties laten genereren en aanpassen 
 
-Methods that can be used for research:
-* https://cmdmethods.nl/cards/stepping-stones/requirement-list
-* https://en.wikipedia.org/wiki/MoSCoW_method
+## Would have
+- AI generated worlds by promts that come out of the form
+- co-op version
