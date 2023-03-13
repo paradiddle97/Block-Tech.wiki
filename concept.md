@@ -1,15 +1,13 @@
 # Concept
+The concept I want to be working on the next couple of weeks is a matching app for gamers to connect them to digital worlds. They can fill in a sort of form to match them to a specific "world". They can choose if they want to enter a world in de past, present or future. Also the season and the envoirement can be picked. For example they want a world in the mountains when it's winter. The last thing they can choose is the size of the map. So it will be accessible for les strong consoles. 
 
-Het concept waar ik mij mee bezig wil gaan houden is het matchen van VR-Gamers met fictieve werelden. Zij kunnen hierbij aangeven wat voor soort wereld zij naar zoeken en zullen daarna een aantal werelden voorgeschoteld krijgen waar ze uit kunnen kiezen. Voorbeelden van voorkeuren die zij kunnen aangeven zijn bijvoorbeeld: 
-- de tijd van de dag
-- het jaar (denk aan steentijd, in het nu of in de verre toekomst)
-- Natuur of juist bebouwd
-- Veel hoogte verschil of juist vlak landschao
-- etc.
+## Research Relatable Matching-apps
+On UNBLND i fount 5 matching-apps for gamers. They were all aimed on finding game friends so it was not really relatable for my matching-app. But it did make me realise that gamers like to get in touch with each other. I thought about wat was really related to my app and stumbled on C.O.D. (Call of Duty). When gamers play online they can filter on what maps they want to match on. This is eventually something close to my concept. In the next image you can see that the user can select a couple of maps they want to play.
 
-## Onderzoek vergelijkbare matching-apps
-Via UNBLND heb ik 5 matching-apps gevonden voor gamers. Deze zijn allemaal gericht op het vinden van game-vrienden. WeGamers is vooral gericht op het krijgen van tips en tricks van ervaren gamers, daarnaast kun je punten krijgen om exclusieve bundels te ontvangen. UNBLND is vooral gericht op het koppelen van gamers met dezelfde interesses. Gamerlink matcht daarentegen gamers op skill level, playstyle, demographics en nog veel meer. Ook hebben ze het hier over het maken van een gepersonaliseerd profiel. Gametree is een app waarmee je gamers kunt vinden op basis van je persoonlijkheid. Je kunt delen welk spel je op dat moment speelt ,hoe lang je al bezig bent en hoeveel spelers je nog nodig hebt in je team. Als laatste app hebben ze het over Plink. Deze app heeft de zelfde swipi functie als Tinder. Je kunt gamers liken en disliken op basis van hun profiel. Het matchsysteem is gebaseerd op skills en je kunt ook groepen aanmaken met verschillende gamers. 
+<img width="500px" alt="wireframes" src="">
 
-All deze apps zijn te downloaden in de AppStore of PlayStore en dus gebaseerd op mobiele telefoons. De meeste hebben een chat functie en soms zelfs de mogelijkheid om een groep aan te maken. Het ene matchingsysteem is gebaseerd op skills en de andere weer op persoonlijkheid. Zo hebben ze allemaal verschillende functies die op elkaar lijken, maar allemaal wel met het doel om mensen te verbinden. 
+The only difference with my matching app is that you can't manually choose your world, but your world will be generated after a couple of filters the user put in the form.
 
-*https://unblnd.com/blog/5-best-apps-to-find-gaming-friends-instantly* 
+sources:
+https://unblnd.com/blog/5-best-apps-to-find-gaming-friends-instantly
+https://preview.redd.it/bkbfbp3hhuq41.png?width=960&crop=smart&auto=webp&v=enabled&s=4e63294ffecc822716abb7dfae431240e9e4af9b

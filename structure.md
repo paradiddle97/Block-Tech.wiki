@@ -34,4 +34,4 @@ Here you can see the client / server flow.
 For my database I am using objects, with an ID and string information about the maps. The datatypes in the database matches with the form on the client-side. For the suggestions page the datatype will only be strings.
 
 ## Collections 
-In my database I'm using two collections. In the first one, named maps, is all the information about the maps and in the second one all the suggestions will be stored that the users send in.
+In my database I'm using two collections. In the first one, named maps is all the information about the maps and in the second one, named suggestions, are all the suggestions that the users send in.

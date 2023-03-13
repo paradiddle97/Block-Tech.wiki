@@ -31,15 +31,3 @@ This is a very simple extention. It just visualizes your file icons. So for exam
 
 ### vscode-pets
 One of the cutest extentions there it. With this extention you can have virtual pets in your code editor. 
-
-
-
-<!-- dit moet ik nog ff schrijven:
-https://code.visualstudio.com/docs/getstarted/themes
-https://code.visualstudio.com/docs/getstarted/settings
-https://marketplace.visualstudio.com
-https://github.com/spaceship-prompt/spaceship-prompt
-https://zsh.sourceforge.io/Intro/intro_8.html
-https://www.ibm.com/docs/en/aix/7.1?topic=commands-creating-command-alias-alias-shell-command
-
- -->
