@@ -1,4 +1,4 @@
-# Welkom bij mijn Project-Tech Wiki!
+# Welkom at my Project-Tech Wiki!
 This Wiki is a documentation of all research that has been done and how they are implemented in the project.
 
 ## What is the project about?

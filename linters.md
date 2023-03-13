@@ -30,7 +30,7 @@ When I looked for information about JSCS I found that they merged with ESLint. "
 ### Standard JS
 Standard JS says it saves you time i 3 ways:
 - No confuguration. You don't have to manage any files.
-- It automatically formats code. You just have to run <pre><code>--fix</code></pre>
+- It automatically formats code. You just have to run <code>--fix</code>
 - It catches style issues and programmer errors early
 (StandardJS, 2023)
 
