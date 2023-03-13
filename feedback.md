@@ -11,6 +11,7 @@ Ik zie dat je bij je jobstories een paar hebt opgeschreven, maar je hebt niet du
 
 Zorg ervoor dat je je wiki dus up-to-date houdt en ga verder aan de slag met je code, succes!
 
+
 ## Backend Development
 
 ### Week 1 
@@ -22,8 +23,17 @@ De HTML en CSS code komen uiteindelijk op een andere plek in je repo. Maar daat 
 Oh en nog een tip, kies of je wel of geen puntkomma gebruikt om je coderegels af te sluiten. Laat ze lekker weg, ook op regel 1.
 
 ### Week 2
+Hi Niels, goed om te horen dat het goed gaat. Blok tech was voor mij vroeger ook lastig, maar als je goed bij blijft en bij vastlopen vragen blijft stellen, moet het goed komen. Als er nog vragen zijn kun je mij of Pip benaderen op Teams, Succes!
+
+### Week 3
+Hi Niels, het lijkt alsof je lekker bezig bent, ga zo door! Als er nog vragen zijn, kun je mij of Pip een berichtje sturen op teams. Succes!
 
 
 ## Frontend Development
 
 ### Week 2
+Hi Niels, Volgens mij ben je goed op weg, het is inderdaad zo dat je je html wilt renderen op de server, en dan vervolgens dat wilt serveren aan de browser. Hierna kun je nog allemaal client-side scripts toevoegen. Verder qua API's (tenzij er iets is verandert en deze API niet meer gratis is) zou ik voor jouw vr games concept deze gebruiken.
+
+Qua het dom manipulatie probleem en over het algemeen als het gaat over opdrachten, ik ben niet bekend met deze opdrachten dus het als je iets niet begrijpt over de opdracht of over JS, kun je dan de opdracht neer zetten en waar je tegen aan loopt, dan kan ik je gericht helpen.
+
+Goed dat je onderzoek hebt gedaan over arrow functions. Als je ze vaak gebruikt wordt het vanzelf iets aar je aan went! Als er verder nog vragen zijn beantwoorden ik of Pip ze graag op teams, Succes!

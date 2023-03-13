@@ -5,7 +5,6 @@ De requirements die bij de jobstory (een wereld samen stellen) zouden kunnen hor
 - De app moet laten zien wat voor opties er allemaal zijn om een wereld mee te kunnen creëren
 - De gebruiker moet meerdere opties aan kunnen klikken per onderwerp 
 - De gebruiker moet na het selecteren van de opties een wereld te zien krijgen die matcht bij diens behoeften
-- 
 
 ## Should have
 - De gebruiker moet later uit meerdere werelden kunnen kiezen

@@ -1,4 +1,8 @@
 # Welkom bij mijn Project-Tech Wiki!
+This Wiki is a documentation of all research that has been done and how they are implemented in the project.
 
-## Wie Wat Waar?
-Ik deze wiki ga ik alles vertellen over de voortgang bij Project-Tech 22/23. Dit Project gaat over het maken van een een matching-app. Ik heb hierbij gekozen om een matching-app te maken voor gamers. Deze matching-app matcht gamers met een costum map waarin ze kunnen gamen. Ze kunnen hierbij opgeven wat hun behoeften zijn qua bijvoorbeeld omgeving, tijd van de dag, specifieke geluiden en sfeer.
+## What is the project about?
+The project is about a progressive enhanced interface that retrieves and/or sends data from/to a database. This is done with HTML, CSS, Javascript, Git, Node.js and MongoDB.
+
+## Feature
+The feature I have worked on is a form where the user can fill in their preferences for a digital world they want to visit. This could be a PC, Mobile or VR-world. There will also be a form to send in suggestions for new worlds.

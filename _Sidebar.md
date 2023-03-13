@@ -10,7 +10,6 @@
 * [Version Control](https://github.com/N13L5A97/Block-Tech/wiki/git)
 * [Local Dev Environment](https://github.com/N13L5A97/Block-Tech/wiki/local)
 * [Linters and Standards](https://github.com/N13L5A97/Block-Tech/wiki/linters)
-* [Deployment](https://github.com/N13L5A97/Block-Tech/wiki/deployment)
 
 ## Server-side
 * [Templating engine](https://github.com/N13L5A97/Block-Tech/wiki/templating)
@@ -24,5 +23,4 @@
 
 ## Meta 
 * [Feedback](https://github.com/N13L5A97/Block-Tech/wiki/feedback)
-* [Process](https://github.com/N13L5A97/Block-Tech/wiki/process)
 * [Resources](https://github.com/N13L5A97/Block-Tech/wiki/resources)

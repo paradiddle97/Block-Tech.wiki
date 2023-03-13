@@ -1,10 +1,9 @@
 # Job Story
-- Als gamer wil ik zelf een wereld samen kunnen stellen om een meer persoonlijke ervaring te krijgen.
-- Als gamer wil ik een account kunnen maken om mijn werelden op te slaan.
-- Als gamer wil ik mijn werelden kunnen delen met mijn vrienden zodat zij mijn persoonlijke wereld kunnen zien
-- Als gamer wil ik kunnen kiezen uit meerdere werelden die passen bij mijn behoeften.
-- Als gamer wil ik snel terug kunnen gaan naar mijn laatst bezochte wereld.
+- As a gamer I want to be able to put together my own world to get a more personal experience.
+- As a gamer I want to be able to create an account to save my worlds.
+- As a gamer I want to be able to share my worlds with my friends so they can see my personal world
+- As a gamer I want to be able to choose from multiple worlds that suit my needs.
+- As a gamer I want to be able to quickly go back to my last visited world.
 
-
-## Gekozen Job Story
-Ik heb gekozen voor de eerste job story, het samenstellen van een wereld, omdat ik denk dat dit een van de belangrijkste functies is binnen een matching-app en hier het meeste van kan leren. Hoe ik dit voor me zie is dat de gebruiker kan aangeven hoe diens wereld er ongeveer uit meot komen te zien en dat de app dan hen dan een wereld voorschotelt. 
+## Chosen Job Story
+I chose the first job story, being able to put together a world, because I think this is one of the most important features in a matching-app. I think I will learn the most of this feature with requesting and posting things to the database. I want to be able to make a form where the user can send in their needs for a digital world and get the right world from the database to present to them.
