@@ -11,7 +11,7 @@
 * [🪄 Linters and Standards](https://github.com/N13L5A97/Block-Tech/wiki/linters)
 
 ## Server-side
-* [🧩 Templating engine](https://github.com/N13L5A97/Block-Tech/wiki/templating)
+* [🧩 Templating Engine](https://github.com/N13L5A97/Block-Tech/wiki/templating)
 * [🗃️ Application and Database structure](https://github.com/N13L5A97/Block-Tech/wiki/structure)
 
 ## Client-side
