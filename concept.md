@@ -4,7 +4,9 @@ The concept I want to be working on the next couple of weeks is a matching app f
 ## Research Relatable Matching-apps
 On UNBLND i fount 5 matching-apps for gamers. They were all aimed on finding game friends so it was not really relatable for my matching-app. But it did make me realise that gamers like to get in touch with each other. I thought about wat was really related to my app and stumbled on C.O.D. (Call of Duty). When gamers play online they can filter on what maps they want to match on. This is eventually something close to my concept. In the next image you can see that the user can select a couple of maps they want to play.
 
-<img width="500px" alt="wireframes" src="">
+
+![callOfDuty](https://user-images.githubusercontent.com/112495196/224815781-dfebdbad-d87b-48b7-8397-26be754434e7.png)
+
 
 The only difference with my matching app is that you can't manually choose your world, but your world will be generated after a couple of filters the user put in the form.
 
