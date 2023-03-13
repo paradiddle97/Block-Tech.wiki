@@ -3,3 +3,4 @@ For the client Javascript I'm using a web API window.alert. This API can show al
 
 With CSS I enhanced the form where users can fill in their preferences for their digital. It makes it just more satisfying to look at. 
 
+<img width="453" alt="window alert" src="https://user-images.githubusercontent.com/112495196/224822592-13ab96e8-9594-4564-ad77-39dbb4f1ad75.png">
