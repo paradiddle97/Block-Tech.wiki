@@ -10,10 +10,15 @@ Browser of web API's are built into your web browser and are able to expose data
 Third-party API's are not built into the browser by default, and you generally have to retrieve their code and information from somewhere on the Web.
 
 ### How to recieve data from an API
-<pre><code>This is a code block.</code></pre>
+<pre><code>
+fetch("http://example.com/movies.json")
+  .then((response) => response.json())
+  .then((data) => console.log(data));
+  </code></pre>
 
 Sources: 
 - https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Introduction
+- https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch
 - https://www.w3schools.com/js/js_api_intro.asp
 
 
@@ -63,4 +68,16 @@ This was possible because of the window.alert web API.
 
 I did this the following way:
 
-<pre><code>This is a code block.</code></pre>
+In my server.js
+<code>  
+    const response = await fetch('http://api.weatherapi.com/v1/current.json?key=aaf14135468247f8ae8175055230803&q=Amsterdam') <br>
+    const weatherData = await response.json() <br>
+    const weather = weatherData.current <br>
+    res.render('[page url]', { weather }) <br>
+</code>
+
+In my ejs file:
+<code> 
+    <%= weather.temp_c %> <br>
+    <%= weather.condition.icon %>
+</code> 
