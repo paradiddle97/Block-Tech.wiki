@@ -42,7 +42,7 @@ The research didn't make me any wiser, but in the lessons we talked about ESLint
 
 For formatting I was already using the VS Code extention: "Prettier". This makes my literally prettier. It makes sure evetything is on the right line and with the right amount of spaces. So your code is more readable. It also works for a lot of programming languages.
 
-[img of languages]
+<img width="1094" alt="languages" src="https://user-images.githubusercontent.com/112495196/224729308-010dd5af-d147-49e4-8b4d-0335cc744653.png">
 
 source: 
 - https://www.codeguru.com/tools/the-top-five-javascript-linting-tools/#:~:text=A%20Linter%20is%20an%20automated,logical%20errors%20in%20your%20program.
