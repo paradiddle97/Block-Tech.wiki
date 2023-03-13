@@ -1,5 +1,5 @@
 # Design
-For the design I'm going for an clear and easy look and feel. 
+For the design I'm going for a clear and easy look and feel. 
 
 ## Colors 
 - Text: #000000 or #ffffff
