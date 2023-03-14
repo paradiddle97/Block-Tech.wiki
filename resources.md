@@ -31,3 +31,6 @@
 - https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control
 - https://kinsta.com/knowledgebase/what-is-github/
 - https://www.makeuseof.com/tag/mac-terminal-commands-cheat-sheet/
+- https://fonts.adobe.com/fonts/new-hero
+- https://openai.com/product/dall-e-2
+- 
