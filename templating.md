@@ -18,11 +18,11 @@ With EJS you also have to use the include keyword to put partials in your code. 
 Handlebars also looks a lot like HTML but uses the variables with 2 or 3 braces — e.g., <code>{{variable}}</code> 
 Unlike the other template engines, you have to register your partials in Handlebars before you can use them. 
 You habe to import the module in your app.js file and use the registerPartials method like this:
-<pre><code>
+
+```javascript
 const hbs = require('hbs');
 hbs.registerPartials(path.join(__dirname, 'views/partials'));
-</code></pre>
-
+```
 
 ## My Choice is EJS
 For me EJS makes the most sense and lookt the easiest to learn. Also multiple people recommended it to me. I think the best thing is that it looks pretty much the samen as HTML and also that you have multiple options to use it with or without escaping. 
