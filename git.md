@@ -22,7 +22,7 @@ Github will mostly be used for pull requests and merging branches. Somethimes ju
 ## The Terminal
 The terminal is a command line interface used to browse trough your files, give commands to your computer, installig software and a lot more. This can be done in a really fast way. Git is installed trough the terminal and you can use it's commands in there. But the terminal had it's own commands as well:
 
-<pre><code>cd   //go inside a directory
+<pre><code>cd      //go inside a directory
 cd ../  //go outside of a directory
 touch   //make a file
 mkdir   //make a directory
