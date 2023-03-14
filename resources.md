@@ -28,3 +28,6 @@
 - https://prettier.io/
 - https://blog.logrocket.com/top-express-js-template-engines-for-dynamic-html-pages/
 - https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch
+- https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control
+- https://kinsta.com/knowledgebase/what-is-github/
+- https://www.makeuseof.com/tag/mac-terminal-commands-cheat-sheet/
